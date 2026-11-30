@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Amit Karmakar — Data, ML and GenAI</title>
+  <desc id="desc">A dark blue banner with connected points representing data and machine learning.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081425"/><stop offset="1" stop-color="#173b68"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#line)" stroke-width="2" opacity=".45"><path d="M800 75 890 112 965 65 1040 105 1120 58M800 75 835 175 925 204 1010 160 1120 196M890 112 925 204M965 65 1010 160 1120 58M1040 105 1120 196"/></g>
+  <g fill="#a5f3fc"><circle cx="800" cy="75" r="6"/><circle cx="890" cy="112" r="5"/><circle cx="965" cy="65" r="7"/><circle cx="1040" cy="105" r="5"/><circle cx="1120" cy="58" r="6"/><circle cx="835" cy="175" r="5"/><circle cx="925" cy="204" r="6"/><circle cx="1010" cy="160" r="5"/><circle cx="1120" cy="196" r="6"/></g>
+  <rect x="70" y="67" width="5" height="36" rx="2.5" fill="url(#line)"/>
+  <text x="96" y="98" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="46" font-weight="700">Amit Karmakar</text>
+  <text x="72" y="146" fill="#c7d8ee" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Data Analyst · Machine Learning · Applied GenAI</text>
+  <text x="72" y="202" fill="#8ea9c9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2">DATA  ·  INSIGHT  ·  DECISIONS</text>
+</svg>
