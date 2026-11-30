@@ -19,7 +19,7 @@ I build practical data projects that turn messy information into clear findings,
 
 | Project | What it explores | Tools |
 |---|---|---|
-| [InsightForge — AI Market Research Engine](https://github.com/amitkarmakar760-glitch/insightforge-market-research) | Multi-agent planning, public-source research, evidence validation and report generation | Python · FastAPI · Gemini · Tavily |
+| [McKinsey: AI Market Research & Strategy Engine](https://github.com/amitkarmakar760-glitch/mckinsey-ai-market-research-strategy-engine) | Multi-agent planning, public-source research, evidence validation and report generation | Python · FastAPI · Gemini · Tavily |
 | [Netflix EDA & Content Clustering](https://github.com/amitkarmakar760-glitch/Netflix-EDA-Clustering) | Catalogue exploration and interpretable K-Means segments for content strategy | Python · Pandas · Scikit-learn |
 | [Amazon Prime Video EDA](https://github.com/amitkarmakar760-glitch/EDA-Amazon-prime) | Joined title-credit data, quality checks and content insights | Python · Pandas · Seaborn |
 | [Amazon Prime Content Dashboard](https://github.com/amitkarmakar760-glitch/Amazon_prime-DashBoard) | Interactive executive view of catalogue mix and release patterns | Power BI · DAX · Power Query |
